@@ -12,4 +12,5 @@ My rates are negotiable, depending on your objectives.
 
 What are you waiting for? 
 
-[i;qge qlt](C:\Users\lenovo\Downloads\McGuirkHeadshot2023  (6).jpg)
+![image alt](https://media.licdn.com/media/AAYABABoAAAAAQAAAAAAAQNjVM0LVhTgTuyf9bOWp8OWYQ.png)
+
