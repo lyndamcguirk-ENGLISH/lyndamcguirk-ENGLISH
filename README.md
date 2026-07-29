@@ -12,5 +12,6 @@ My rates are negotiable, depending on your objectives.
 
 What are you waiting for? 
 
-![image alt](https://media.licdn.com/media/AAYABABoAAAAAQAAAAAAAQNjVM0LVhTgTuyf9bOWp8OWYQ.png)
+![image alt](https://photos.fife.usercontent.google.com/pw/AP1GczN5X6k_7UJ5VzTfzZMueksdk2sf84riYKcDNwexH26MojuVuPyHF_IGZQ=w620-h827-s-no-gm?authuser=0)
+
 
